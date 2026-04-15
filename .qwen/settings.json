@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(mv *)",
+      "Bash(rmdir *)",
+      "Bash(npx *)",
+      "Bash(rm *)",
+      "Bash(npm *)",
+      "Bash(bun *)",
+      "Bash(find *)",
+      "Bash(/home/main/.bun/bin/bun *)",
+      "WebFetch(fsd.how)",
+      "WebFetch(biomejs.dev)"
+    ]
+  },
+  "$version": 3
+}

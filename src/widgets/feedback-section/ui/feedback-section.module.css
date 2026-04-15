@@ -1,0 +1,29 @@
+.container {
+  container: feedback/inline-size;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  align-items: flex-start;
+}
+
+.image {
+  display: none;
+}
+
+.image img {
+  border-radius: var(--radius-sm);
+  aspect-ratio: 1/1;
+}
+
+@container feedback (min-width: 991px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .image {
+    display: block;
+  }
+}

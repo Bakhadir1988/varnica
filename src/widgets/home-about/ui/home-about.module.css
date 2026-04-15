@@ -1,0 +1,49 @@
+.container {
+  container: about/inline-size;
+}
+
+.grid {
+  display: grid;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.title {
+  margin-bottom: var(--space-md);
+}
+
+.text {
+  margin-bottom: var(--space-md);
+}
+
+.item {
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+@container about (min-width: 1140px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .title {
+    margin-bottom: var(--space-lg);
+  }
+
+  .text {
+    margin-bottom: var(--space-lg);
+  }
+}
+
+@media (max-width: 520px) {
+  .button {
+    width: 100%;
+  }
+}

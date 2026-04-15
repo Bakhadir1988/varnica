@@ -1,0 +1,27 @@
+.container {
+  container: tizers/inline-size;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-md);
+}
+
+@container tizers (min-width: 768px) {
+  .items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@container tizers (min-width: 1140px) {
+  .items {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}

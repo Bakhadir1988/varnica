@@ -1,0 +1,7 @@
+:root {
+  --bp-mobile: 767px;
+  --bp-tablet: 1023px;
+  --bp-laptop: 1439px;
+  --bp-desktop: 1440px;
+  --bp-large: 1920px;
+}

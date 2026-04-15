@@ -1,0 +1,19 @@
+:root {
+  --container-width: 1440px;
+  --container-padding: 16px;
+  --container-padding-md: 32px;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-inline: var(--container-padding);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: var(--container-padding-md);
+  }
+}

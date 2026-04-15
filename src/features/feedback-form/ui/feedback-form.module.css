@@ -1,0 +1,47 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  position: relative;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: clamp(25px, 4vw, var(--space-lg));
+}
+
+.image {
+  z-index: 0;
+}
+
+.heading {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  color: var(--color-bg);
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(24px, 3.2vw, 40px);
+  font-family: var(--font-source-serif-pro);
+  font-weight: var(--font-weight-bold);
+  display: inline-block;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  position: relative;
+  width: 100%;
+}
+
+.agreement {
+  position: relative;
+  color: var(--color-bg);
+}
+
+.submit {
+  position: relative;
+}
