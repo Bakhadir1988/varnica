@@ -13,8 +13,6 @@ export const HomePage = () => {
     return null;
   }
 
-  console.log("blocks", blocks);
-
   return (
     <main>
       {blocks.map((block) => {

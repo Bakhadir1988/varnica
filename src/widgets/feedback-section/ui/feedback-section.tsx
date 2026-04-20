@@ -17,7 +17,7 @@ export const FeedbackSection = () => {
               priority
             />
           </div>
-          <FeedbackForm />
+          <FeedbackForm alias="question" />
         </div>
       </div>
     </section>
